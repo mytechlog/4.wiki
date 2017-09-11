@@ -1,0 +1,15 @@
+There is no way to avoid dealing with money and finances these days. Therefore you should try to learn as much as possible to help you make good financial decisions and to increase your confidence about money.
+
+When you make a budget, it should be realistic regarding your income and spending habits. Be sure to include all of your income such as alimony, child support, rental income, or any other. Always use your net income not your gross earnings in these calculations. Once you have the numbers, you can consider how to adjust your spending to stay within your income range. To maintain your budget never exceed your incoming cash flow.
+
+The next step is to total up your expenses, and you should make a list of all monthly expenses. Your list should document each and every expense that you have whether it expense, spontaneous or just a one time expense. Remember that this list needs to have a complete breakdown of your costs. Be sure to add in expenses that you have from restaurant dinners and fast food as well as grocery bills. Reduce expenses linked to your cars, such as gas and insurance. If you have payments that you make quarterly or less frequently, divide them up to reflect a monthly payment. Make sure you include incidental expenses, for instance, baby sitters or storage unit rentals. Try to have the most [accurate list possible](https://www.themuse.com/advice/50-personal-finance-tips-that-will-change-the-way-you-think-about-money).
+
+Now that you have a good idea of your income and expenditures, you can start planning a new budget. Look at each expenditure on your list, and decide what you could do without. If you normally buy coffee from a cafe, calculate how much money you would save on a weekly basis if you bought it from McDonald's instead, or made it at home. Exactly what and how much you are willing to compromise is completely up to you. The first step is identifying expenses that are not necessary so you can use the money for something else.
+
+If your utility bills are rising, you may want to upgrade your appliances to save some money. Upgrading to well-fitted double-glazed windows, for example, can reduce your heating bill dramatically. Besides you can repair any leaky pipes and only run the dishwasher with a full load.
+
+Swap old, inefficient appliances for those that use less energy. Although doing so may cost you some money upfront, over the long-term you will save a fair penny on your utility bills. Unplug the appliances you do not need. In time you will notice significant savings in your energy consumption.
+
+You can make a significant decrease in your heating and cooling bills by improving your insulation, as well as the roof above it. Insulation or roofing issues can be very costly, as maintaining a regular temperature in the home can be expensive. If you invest in the upgrades, it will save you a lot of money in the long run.
+
+Using these tips not only saves you money, but it also helps you start bringing your budget under control. An expensive upgrade can save a lot of money in lowering electricity or water bills. This is one way that you can make your budget more reliable.
