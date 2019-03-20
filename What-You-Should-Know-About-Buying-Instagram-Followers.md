@@ -3,7 +3,7 @@ If you’re one of these people and want to explore the topic further, here we�
 We promise a fun ride, so hop on!
 
 ## **What You Get**
-People believe in profiles that have numerous followers. They view them as influencers in their field and are more inclined to participate in their idea. Actually, you can become one of them when you buy 5000 Instagram followers or even more. 
+People believe in profiles that have numerous followers. They view them as influencers in their field and are more inclined to participate in their idea. Actually, you can become one of them when you [buy 5000 Instagram followers](https://instafollowfast.com/5000-instagram-followers/) or even more. 
 And they’ll bring multiple benefits along the way like:
 •	Bringing new users to your profile when its reach will expand
 •	The followers will arrive on your profile shortly after the purchase
